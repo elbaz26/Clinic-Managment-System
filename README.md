@@ -1,4 +1,4 @@
-# 🏥 Clinic Management System — NTI Final Project
+# 🏥 Clinic Management System — Test
 
 ![Laravel Version](https://img.shields.io/badge/Laravel-v11.0-red?style=flat&logo=laravel)
 ![PHP Version](https://img.shields.io/badge/PHP-v8.2-blue?style=flat&logo=php)
