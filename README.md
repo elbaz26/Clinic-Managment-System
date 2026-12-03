@@ -50,7 +50,7 @@ Developed with by Mohamed Elbaz**.
 - **Frontend:** HTML5, CSS3, Bootstrap 5.3.2 RTL, Blade Templates
 - **Database:** MySQL / MariaDB (XAMPP)
 - **Security:** CSRF Protection, Server-side Validation, Role Middleware
-- **Version Control:** Git & GitHub (`elbaz26/NTI-Final-Project`)
+- **Version Control:** Git & GitHub (`elbaz26`)
 
 ---
 
