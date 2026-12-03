@@ -5,7 +5,6 @@
 ![Bootstrap Version](https://img.shields.io/badge/Bootstrap-v5.3-purple?style=flat&logo=bootstrap)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A comprehensive, full-stack **Clinic Management System** built with **Laravel 11**, **MySQL**, and **Bootstrap 5 (RTL)** as the final graduation project for the **National Telecommunication Institute (NTI)** PHP Full Stack Internship.
 
 Developed with by Mohamed Elbaz**.
 
